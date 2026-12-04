@@ -76,8 +76,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (menuBtn && navLinksMenu) {
         menuBtn.addEventListener('click', () => {
-            menuBtn.classList.toggle('active');
-            navLinksMenu.classList.toggle('active');
+            const isOpen = menuBtn.classList.toggle('active');
+            navLinksMenu.classList.toggle('active', isOpen);
+            menuBtn.setAttribute('aria-expanded', String(isOpen));
+            menuBtn.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
         });
 
         const navLinks = navLinksMenu.querySelectorAll('a');
@@ -85,6 +87,8 @@ document.addEventListener('DOMContentLoaded', () => {
             link.addEventListener('click', () => {
                 menuBtn.classList.remove('active');
                 navLinksMenu.classList.remove('active');
+                menuBtn.setAttribute('aria-expanded', 'false');
+                menuBtn.setAttribute('aria-label', 'Open navigation menu');
             });
         });
     }
@@ -114,14 +118,14 @@ document.addEventListener('DOMContentLoaded', () => {
         '.section-title, .section-subtitle, .stat-card, .skill-card, .timeline-item, .project-grid-card, .cert-carousel-card, .cert-grid-card, .victory-card, .about-left, .about-right, .edu-card, .scroll-reveal'
     );
 
-    // Initial styles setup
-    revealElements.forEach(el => {
-        el.style.opacity = '0';
-        el.style.transform = 'translateY(30px)';
-        el.style.transition = 'opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1)';
-    });
-
-    const revealObserver = new IntersectionObserver((entries, observer) => {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion || !('IntersectionObserver' in window)) {
+        revealElements.forEach(el => {
+            el.style.opacity = '1';
+            el.style.transform = 'none';
+        });
+    }
+    const revealObserver = !reduceMotion && 'IntersectionObserver' in window ? new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
                 entry.target.style.opacity = '1';
@@ -141,10 +145,15 @@ document.addEventListener('DOMContentLoaded', () => {
     }, {
         threshold: 0.05,
         rootMargin: '0px 0px -50px 0px'
-    });
+    }) : null;
 
     revealElements.forEach(el => {
-        revealObserver.observe(el);
+        if (revealObserver) {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(22px)';
+            el.style.transition = 'opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1)';
+            revealObserver.observe(el);
+        }
     });
 
 
@@ -252,25 +261,6 @@ document.addEventListener('DOMContentLoaded', () => {
     /* ==========================================
        7. HERO TERMINAL STATS LOOP
        ========================================== */
-    const uptimeVal = document.getElementById('uptime-val');
-    const pingVal = document.getElementById('ping-val');
-
-    if (uptimeVal) {
-        let uptime = Math.floor(Math.random() * 5000) + 1000;
-        setInterval(() => {
-            uptime++;
-            uptimeVal.innerText = uptime;
-        }, 1000);
-    }
-
-    if (pingVal) {
-        setInterval(() => {
-            const randomPing = Math.floor(Math.random() * 15) + 4;
-            pingVal.innerText = `${randomPing}ms`;
-        }, 3000);
-    }
-
-
     /* ==========================================
        8. DYNAMIC MODAL LIGHTBOX FOR CREDENTIALS
        ========================================== */
@@ -453,26 +443,6 @@ document.addEventListener('DOMContentLoaded', () => {
     /* ==========================================
        13. VISITOR COUNTER
        ========================================== */
-    const visitorCountEl = document.getElementById('visitor-count');
-
-    if (visitorCountEl) {
-        // Uses CounterAPI (free, no signup) to persist a visit count across all visitors.
-        // "up" increments by 1 and returns the new total every time this page loads.
-        fetch('https://api.counterapi.dev/v1/rithwik-portfolio/hero-visits/up')
-            .then(res => res.json())
-            .then(data => {
-                if (data && typeof data.count !== 'undefined') {
-                    visitorCountEl.innerText = data.count;
-                }
-            })
-            .catch(() => {
-                // Fail silently if the counter service is unreachable —
-                // leave the placeholder dash rather than breaking the page.
-                visitorCountEl.innerText = '—';
-            });
-    }
-
-
     /* ==========================================
        14. MAGNETIC BUTTON EFFECT
        ========================================== */

@@ -4,21 +4,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dokku Rithwik | Portfolio</title>
+    <title>Dokku Rithwik — Software, Data &amp; IoT Projects</title>
 
     <!-- SEO Meta Tags -->
     <meta name="description"
-        content="Portfolio of Dokku Rithwik - B.Tech Computer Science & Engineering (Data Science) student at CMRCET, 1st Place Winner at CodeStorm 2K26, IoT Security & Data Analytics Enthusiast.">
+        content="Dokku Rithwik is a B.Tech Computer Science and Data Science student at CMR College of Engineering & Technology, building software, data and IoT projects.">
     <meta name="keywords"
         content="Dokku Rithwik, Rithwik Dokku, CMRCET, Data Science, Portfolio, IoT Security, AuthSphere, SecureNodeX, Safeon, Smart Charger, Arogya Drishti">
     <meta name="author" content="Dokku Rithwik">
+    <meta name="theme-color" content="#080a0e">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://rithwikdokku.github.io/">
-    <meta property="og:title" content="Dokku Rithwik | Portfolio">
+    <meta property="og:url" content="https://rithwik07.vercel.app/">
+    <meta property="og:title" content="Dokku Rithwik — Portfolio">
     <meta property="og:description"
-        content="Explore the engineering projects, hackathon achievements, and technical capabilities of Dokku Rithwik.">
+        content="Explore software, data and IoT projects by Dokku Rithwik.">
     <meta property="og:image" content="profile.jpg">
 
     <!-- Twitter -->
@@ -77,17 +78,16 @@
     <nav class="nav-bar">
         <div class="nav-container">
             <div class="nav-logo-placeholder"></div>
-            <button class="menu-toggle" id="menu-btn" aria-label="Toggle Menu">
+            <button class="menu-toggle" id="menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links-menu">
                 <span class="bar"></span>
                 <span class="bar"></span>
             </button>
             <div class="nav-links" id="nav-links-menu">
                 <a href="#about">ABOUT</a>
-                <a href="#skills">SKILLS</a>
                 <a href="#experience">EXPERIENCE</a>
                 <a href="#projects">PROJECTS</a>
+                <a href="#skills">SKILLS</a>
                 <a href="#achievements">ACHIEVEMENTS</a>
-                <a href="#certifications">CERTIFICATIONS</a>
                 <a href="#contact">CONTACT</a>
             </div>
         </div>
@@ -100,21 +100,19 @@
         <section id="hero" class="hero-section">
             <div class="hero-container">
 
-                <!-- Corner System Readouts -->
+                <!-- Hero introduction -->
                 <div class="hero-corner-stats">
-                    <span class="corner-stat-left">SECURITY-ORIENTED DATA SCIENCE ENGINEER</span>
-                    <span class="corner-stat-right">CGPA: <strong>7.7</strong> &nbsp;/&nbsp; PROJECTS:
-                        <strong>4</strong> &nbsp;/&nbsp; VISITORS: <strong id="visitor-count">—</strong></span>
+                    <span class="corner-stat-left">COMPUTER SCIENCE &amp; DATA SCIENCE STUDENT</span>
+                    <span class="corner-stat-right">HYDERABAD, INDIA</span>
                 </div>
 
                 <div class="hero-dashboard-wrapper">
                     <div class="hero-left-col">
                         <h1 class="hero-title">DOKKU<br>RITHWIK</h1>
-                        <p class="hero-tagline">Building secure software, intelligent IoT systems, and AI-powered
-                            solutions that solve real-world problems.</p>
+                        <p class="hero-tagline">I build practical software, data and IoT projects, with a focus on secure systems and thoughtful engineering.</p>
 
                         <div class="hero-cta-row">
-                            <a href="resume.pdf" download="Dokku_Rithwik_Resume.pdf" class="resume-btn">
+                            <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="resume-btn">
                                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                                     <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
@@ -124,6 +122,7 @@
                                 </svg>
                                 <span>Download Resume</span>
                             </a>
+                            <a href="#projects" class="hero-project-link">Explore selected work</a>
                         </div>
                     </div>
 
@@ -138,20 +137,14 @@
                                 <span class="terminal-title">RITHWIK@CMRCET:~</span>
                             </div>
                             <div class="terminal-body">
-                                <div class="terminal-line"><span class="t-prompt">$</span> cat telemetry_status.json
+                                <div class="terminal-line"><span class="t-prompt">$</span> cat about.json
                                 </div>
                                 <div class="terminal-output">{
-                                    <span class="t-key">"node"</span>: <span class="t-str">"DOKKU_RITHWIK"</span>,
-                                    <span class="t-key">"status"</span>: <span class="t-str">"ACTIVE // ONLINE"</span>,
-                                    <span class="t-key">"telemetry"</span>: {
-                                    <span class="t-key">"core"</span>: <span class="t-str">"Data Science &
-                                        Security"</span>,
-                                    <span class="t-key">"uptime"</span>: <span class="t-val"
-                                        id="uptime-val">3478</span>,
-                                    <span class="t-key">"ping"</span>: <span class="t-val" id="ping-val">12ms</span>
-                                    },
-                                    <span class="t-key">"interfaces"</span>: [<span class="t-str">"IoT"</span>, <span
-                                        class="t-str">"AI"</span>, <span class="t-str">"Web"</span>]
+                                    <span class="t-key">"name"</span>: <span class="t-str">"DOKKU RITHWIK"</span>,
+                                    <span class="t-key">"degree"</span>: <span class="t-str">"B.Tech CSE (Data Science)"</span>,
+                                    <span class="t-key">"focus"</span>: [<span class="t-str">"Software"</span>, <span class="t-str">"Data"</span>, <span class="t-str">"IoT"</span>],
+                                    <span class="t-key">"based_in"</span>: <span class="t-str">"Hyderabad, India"</span>,
+                                    <span class="t-key">"currently"</span>: <span class="t-str">"Building & learning"</span>
                                     }
                                 </div>
                                 <div class="terminal-line"><span class="t-prompt">$</span> <span
@@ -159,39 +152,19 @@
                             </div>
                         </div>
 
-                        <div class="hero-mini-stats">
-                            <div class="mini-stat">
-                                <span class="mini-stat-number">5+</span>
-                                <span class="mini-stat-label">HACKATHONS</span>
-                            </div>
-                            <div class="mini-stat">
-                                <span class="mini-stat-number">1st</span>
-                                <span class="mini-stat-label">CODESTORM</span>
-                            </div>
-                            <div class="mini-stat">
-                                <span class="mini-stat-number">4</span>
-                                <span class="mini-stat-label">PROJECTS</span>
-                            </div>
+                        <div class="hero-mini-stats" aria-label="Portfolio highlights">
+                            <div class="mini-stat"><span class="mini-stat-number">01</span><span class="mini-stat-label">SOFTWARE</span></div>
+                            <div class="mini-stat"><span class="mini-stat-number">02</span><span class="mini-stat-label">DATA</span></div>
+                            <div class="mini-stat"><span class="mini-stat-number">03</span><span class="mini-stat-label">IoT</span></div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Scrolling Marquee Ticker -->
-                <div class="marquee-container">
-                    <div class="marquee-content">
-                        <span>DATA SCIENCE</span> ✦ <span>IOT SECURITY</span> ✦ <span>1ST PLACE @ CODESTORM'26</span> ✦
-                        <span>5+ HACKATHONS</span> ✦ <span>AUTHSPHERE</span> ✦ <span>CMRCET</span> ✦ <span>OPEN
-                            SOURCE</span> ✦ <span>DEVELOPER</span> ✦
-                        <span>DATA SCIENCE</span> ✦ <span>IOT SECURITY</span> ✦ <span>1ST PLACE @ CODESTORM'26</span> ✦
-                        <span>5+ HACKATHONS</span> ✦ <span>AUTHSPHERE</span> ✦ <span>CMRCET</span> ✦ <span>OPEN
-                            SOURCE</span> ✦ <span>DEVELOPER</span> ✦
-                    </div>
-                </div>
             </div>
         </section>
 
         <!-- About Section -->
-        <section id="about" class="about-section">
+        <section id="about" class="about-section scroll-reveal">
             <div class="section-container">
                 <h2 class="section-title">The Profile</h2>
                 <span class="section-subtitle">identity & vision</span>
@@ -205,19 +178,12 @@
                     </div>
                     <div class="about-right">
                         <div class="bio-text-large">
-                            <p>I am Dokku Rithwik and currently a Computer Science student with specialization in Data
-                                Science who has the desire to develop software to solve real-life problems using various
-                                tools such as secure IoT, AI systems, and the latest web-based systems.</p>
-                            <p>From a hobby of discovering how different technologies function to developing secure,
-                                intelligent, and impact-bearing systems has been the growth of my desire to learn how to
-                                use engineering skills and discover new technologies in every project developed by me.
-                            </p>
-                            <p>Apart from programming, I have always been eager to learn new things, experiment and
-                                challenge myself to become a better software engineer. The best technology is not only
-                                innovative but also secure and practical.</p>
+                            <p>I’m a Computer Science and Engineering student specializing in Data Science at CMR College of Engineering &amp; Technology. I enjoy turning ideas into practical projects across software, data and connected devices.</p>
+                            <p>My work ranges from IoT prototypes and security-focused systems to data-led applications. I’m interested in building technology that is useful, understandable and thoughtfully engineered.</p>
+                            <p>Outside class, I take part in hackathons, keep learning through hands-on projects, and collaborate with student communities.</p>
                         </div>
 
-                        <!-- Stats Grid (moved from hero) -->
+                        <!-- Selected highlights -->
                         <div class="stats-grid about-stats-grid">
                             <div class="stat-card">
                                 <span class="stat-number">5+</span>
@@ -229,7 +195,7 @@
                             </div>
                             <div class="stat-card">
                                 <span class="stat-number">4</span>
-                                <span class="stat-label">ENGINEERING PROJECTS</span>
+                                <span class="stat-label">PROJECTS ON THIS SITE</span>
                             </div>
                         </div>
                     </div>
@@ -238,15 +204,15 @@
         </section>
 
         <!-- Skills Section -->
-        <section id="skills" class="skills-section">
+        <section id="skills" class="skills-section scroll-reveal">
             <div class="section-container">
-                <h2 class="section-title text-center">The Expertise</h2>
-                <span class="section-subtitle text-center">technical capabilities</span>
+                <h2 class="section-title text-center">Skills &amp; tools</h2>
+                <span class="section-subtitle text-center">what I work with</span>
 
                 <div class="skills-grid">
                     <!-- Category 1 -->
                     <div class="skill-card">
-                        <h3 class="skill-category-title">FOUNDATIONS</h3>
+                        <h3 class="skill-category-title">PROGRAMMING</h3>
                         <ul class="skill-list">
                             <li>
                                 <div class="skill-info-row">
@@ -270,7 +236,7 @@
                             </li>
                             <li>
                                 <div class="skill-info-row">
-                                    <span class="skill-name">HTML5 & CSS3</span>
+                                    <span class="skill-name">Data Structures using C</span>
                                 </div>
                             </li>
                         </ul>
@@ -278,43 +244,44 @@
 
                     <!-- Category 2 -->
                     <div class="skill-card">
-                        <h3 class="skill-category-title">ECOSYSTEM</h3>
+                        <h3 class="skill-category-title">DATA &amp; WEB</h3>
                         <ul class="skill-list">
                             <li>
                                 <div class="skill-info-row">
-                                    <span class="skill-name">Data Analytics & ML</span>
+                                    <span class="skill-name">Pandas &amp; NumPy</span>
                                 </div>
                             </li>
                             <li>
                                 <div class="skill-info-row">
-                                    <span class="skill-name">Tableau Visualizations</span>
+                                    <span class="skill-name">Algorithmic Problem Solving</span>
                                 </div>
                             </li>
                             <li>
                                 <div class="skill-info-row">
-                                    <span class="skill-name">MySQL Database</span>
+                                    <span class="skill-name">HTML &amp; CSS</span>
                                 </div>
                             </li>
                             <li>
                                 <div class="skill-info-row">
-                                    <span class="skill-name">Node.js</span>
+                                    <span class="skill-name">Tableau</span>
                                 </div>
                             </li>
+                            <li><div class="skill-info-row"><span class="skill-name">MySQL &amp; DBMS</span></div></li>
                         </ul>
                     </div>
 
                     <!-- Category 3 -->
                     <div class="skill-card">
-                        <h3 class="skill-category-title">THE CRAFT</h3>
+                        <h3 class="skill-category-title">TOOLS &amp; HARDWARE</h3>
                         <ul class="skill-list">
                             <li>
                                 <div class="skill-info-row">
-                                    <span class="skill-name">IoT Node Security</span>
+                                    <span class="skill-name">Git &amp; GitHub</span>
                                 </div>
                             </li>
                             <li>
                                 <div class="skill-info-row">
-                                    <span class="skill-name">ESP32 & ESP32-S3</span>
+                                    <span class="skill-name">ESP32 &amp; ESP32-S3</span>
                                 </div>
                             </li>
                             <li>
@@ -324,12 +291,12 @@
                             </li>
                             <li>
                                 <div class="skill-info-row">
-                                    <span class="skill-name">Low-Level Design (LLD)</span>
+                                    <span class="skill-name">VS Code &amp; LaTeX</span>
                                 </div>
                             </li>
                             <li>
                                 <div class="skill-info-row">
-                                    <span class="skill-name">Relay Modules & Sensors</span>
+                                    <span class="skill-name">Relay Modules &amp; Sensors</span>
                                 </div>
                             </li>
                         </ul>
@@ -339,10 +306,23 @@
         </section>
 
         <!-- Chronology / Education & Experience -->
-        <section id="experience" class="experience-section">
+        <section id="experience" class="experience-section scroll-reveal">
             <div class="section-container">
-                <h2 class="section-title">The Chronology</h2>
-                <span class="section-subtitle">education & activities</span>
+                <h2 class="section-title">Experience &amp; education</h2>
+                <span class="section-subtitle">where I learn and contribute</span>
+
+                <div class="timeline experience-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-meta">
+                            <span class="timeline-date">NOV 2026 — PRESENT</span>
+                            <span class="timeline-location">Hyderabad, Telangana · On-site</span>
+                        </div>
+                        <div class="timeline-content">
+                            <h4 class="timeline-title">Intern · SDD, MCEME</h4>
+                            <p class="timeline-desc">Ministry of Defence, Government of India · Internship</p>
+                        </div>
+                    </div>
+                </div>
 
                 <!-- Education Cards Grid (Side-by-Side) -->
                 <div class="education-grid">
@@ -368,41 +348,29 @@
                     </div>
                     <!-- Card 3 -->
                     <div class="edu-card">
-                        <span class="edu-date">2022</span>
+                        <span class="edu-date">2020</span>
                         <h4 class="edu-title">Secondary (SSC)</h4>
-                        <p class="edu-institution">Sri Chaitanya Techno School</p>
+                        <p class="edu-institution">Sri Chaitanya School</p>
                         <div class="edu-score-line">
-                            <span class="edu-score-val">8.7 / 10</span>
-                            <span class="edu-score-lbl">GPA</span>
+                            <span class="edu-score-val">SSC</span>
+                            <span class="edu-score-lbl">BOARD</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="timeline">
-                    <!-- Timeline Item 1 -->
-                    <div class="timeline-item">
-                        <div class="timeline-meta">
-                            <span class="timeline-date">JUL 2026 — PRESENT</span>
-                            <span class="timeline-location">CMRCET, Hyderabad</span>
-                        </div>
-                        <div class="timeline-content">
-                            <h4 class="timeline-title">Campus Crew @ CMRCET</h4>
-                            <p class="timeline-desc">HackerRank</p>
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
 
         <!-- Projects Section (Redesigned as clean Grid) -->
-        <section id="projects" class="projects-section">
+        <section id="projects" class="projects-section scroll-reveal">
             <div class="section-container">
                 <h2 class="section-title text-center">The Ledger</h2>
                 <span class="section-subtitle text-center">engineering projects</span>
 
                 <div class="projects-grid-layout">
                     <!-- Project 1: AuthSphere -->
-                    <div class="project-grid-card">
+                    <article class="project-grid-card">
+                        <img class="project-card-image" src="authsphere_project.png" alt="AuthSphere project interface" loading="lazy">
                         <div class="p-card-status-bar">
                             <span class="p-card-status-led led-cyan"></span>
                             <span class="p-card-status-text">ECC_SECURE</span>
@@ -427,10 +395,12 @@
                             <span class="p-card-tag">MQTT</span>
                             <span class="p-card-tag">IOT</span>
                         </div>
-                    </div>
+                        <a class="repo-link" href="https://github.com/rithwikd-07/Authsphere" target="_blank" rel="noopener noreferrer">View project on GitHub <span aria-hidden="true">↗</span></a>
+                    </article>
 
                     <!-- Project 2: SAFEON -->
-                    <div class="project-grid-card">
+                    <article class="project-grid-card">
+                        <img class="project-card-image" src="safeon_project.png" alt="SAFEON wearable safety project" loading="lazy">
                         <div class="p-card-status-bar">
                             <span class="p-card-status-led led-green"></span>
                             <span class="p-card-status-text">ONLINE</span>
@@ -454,10 +424,12 @@
                             <span class="p-card-tag">GPS Camera</span>
                             <span class="p-card-tag">Module IoT</span>
                         </div>
-                    </div>
+                        <a class="repo-link" href="https://github.com/rithwikd-07" target="_blank" rel="noopener noreferrer">Explore related repositories <span aria-hidden="true">↗</span></a>
+                    </article>
 
                     <!-- Project 3: Smart Charger -->
-                    <div class="project-grid-card">
+                    <article class="project-grid-card">
+                        <img class="project-card-image" src="smart_charger_project.png" alt="Smart Charger IoT project" loading="lazy">
                         <div class="p-card-status-bar">
                             <span class="p-card-status-led led-yellow"></span>
                             <span class="p-card-status-text">STANDBY</span>
@@ -481,10 +453,12 @@
                             <span class="p-card-tag">IoT Relay</span>
                             <span class="p-card-tag">Sensors</span>
                         </div>
-                    </div>
+                        <a class="repo-link" href="https://github.com/rithwikd-07" target="_blank" rel="noopener noreferrer">Explore related repositories <span aria-hidden="true">↗</span></a>
+                    </article>
 
                     <!-- Project 4: Arogya Drishti -->
-                    <div class="project-grid-card">
+                    <article class="project-grid-card">
+                        <img class="project-card-image" src="arogya_drishti_project.png" alt="Arogya Drishti healthcare project" loading="lazy">
                         <div class="p-card-status-bar">
                             <span class="p-card-status-led led-indigo"></span>
                             <span class="p-card-status-text">ENCRYPTED</span>
@@ -507,13 +481,32 @@
                             <span class="p-card-tag">Database Mgmt</span>
                             <span class="p-card-tag">Security</span>
                         </div>
-                    </div>
+                        <a class="repo-link" href="https://github.com/rithwikd-07" target="_blank" rel="noopener noreferrer">Explore related repositories <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <!-- Project 5: Disaster Impact Assessment -->
+                    <article class="project-grid-card repo-project-card">
+                        <div class="p-card-status-bar"><span class="p-card-status-led led-cyan"></span><span class="p-card-status-text">DATA &amp; MAPPING</span><span class="p-card-port">GITHUB</span></div>
+                        <div class="p-card-header"><span class="p-card-num">05 // DISASTER DATA</span><h3 class="p-card-title">Disaster Impact Assessment</h3></div>
+                        <p class="p-card-summary">A Flask and machine-learning demo that estimates low, moderate or severe damage from satellite imagery using interpretable image features and a Random Forest classifier.</p>
+                        <div class="p-card-tags"><span class="p-card-tag">Python</span><span class="p-card-tag">Flask</span><span class="p-card-tag">OpenCV</span><span class="p-card-tag">Scikit-learn</span></div>
+                        <a class="repo-link" href="https://github.com/rithwikd-07/Disaster-impact-assessment" target="_blank" rel="noopener noreferrer">View project on GitHub <span aria-hidden="true">↗</span></a>
+                    </article>
+
+                    <!-- Project 6: Real-time Chat -->
+                    <article class="project-grid-card repo-project-card">
+                        <div class="p-card-status-bar"><span class="p-card-status-led led-green"></span><span class="p-card-status-text">FULL-STACK WEB</span><span class="p-card-port">GITHUB</span></div>
+                        <div class="p-card-header"><span class="p-card-num">06 // REAL-TIME WEB</span><h3 class="p-card-title">Real-Time Chat Application</h3></div>
+                        <p class="p-card-summary">A live chat application with a React and Vite client, Express server and Socket.IO messaging.</p>
+                        <div class="p-card-tags"><span class="p-card-tag">React</span><span class="p-card-tag">Express</span><span class="p-card-tag">Socket.IO</span><span class="p-card-tag">Vite</span></div>
+                        <a class="repo-link" href="https://github.com/rithwikd-07/real-time-chat-application" target="_blank" rel="noopener noreferrer">View project on GitHub <span aria-hidden="true">↗</span></a>
+                    </article>
                 </div>
             </div>
         </section>
 
         <!-- Achievements Section (Victory & Competitive History) -->
-        <section id="achievements" class="achievements-section">
+        <section id="achievements" class="achievements-section scroll-reveal">
             <div class="section-container">
                 <h2 class="section-title text-center">Achievements</h2>
                 <span class="section-subtitle text-center">competitive legacy & accolades</span>
@@ -638,7 +631,7 @@
         </section>
 
         <!-- Certifications Section -->
-        <section id="certifications" class="certifications-section">
+        <section id="certifications" class="certifications-section scroll-reveal">
             <div class="section-container">
                 <h2 class="section-title text-center">Validations</h2>
                 <span class="section-subtitle text-center">certified courses</span>
@@ -681,7 +674,7 @@
         </section>
 
         <!-- Connect Section -->
-        <section id="contact" class="connect-section scroll-reveal">
+        <section id="contact" class="connect-section">
             <div class="section-container">
                 <!-- Connect Header Grid Box -->
                 <div class="connect-header-box">
@@ -690,10 +683,10 @@
                 </div>
 
                 <!-- Connect Content Card -->
-                <div class="connect-card-container">
+        <div class="connect-card-container">
 
                     <div class="connect-social-middle-grid">
-                        <a href="https://github.com/rithwikd-lang" target="_blank" class="connect-btn-pill">
+                        <a href="https://github.com/rithwikd-07" target="_blank" rel="noopener noreferrer" class="connect-btn-pill">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
                                 <path
@@ -730,8 +723,8 @@
                         </a>
                     </div>
 
-                    <div class="connect-card-footer">
-                        <span>POWERED BY DOKKU RITHWIK</span>
+        <div class="connect-card-footer">
+                        <span>HYDERABAD, INDIA · OPEN TO LEARNING &amp; COLLABORATION</span>
                     </div>
                 </div>
             </div>
@@ -743,13 +736,13 @@
         <div class="footer-container">
             <div class="footer-left">
                 <span class="footer-brand">DOKKU RITHWIK</span>
-                <p class="footer-tagline">“FOCUSED ON PATTERNS, DRIVEN BY SECURITY.”</p>
+                <p class="footer-tagline">Computer Science · Data · Connected Systems</p>
             </div>
         </div>
     </footer>
 
     <!-- Script File -->
-    <script src="script.js?v=welcome-update"></script>
+    <script src="script.js?v=portfolio-refresh"></script>
 </body>
 
 </html>
