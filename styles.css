@@ -419,7 +419,12 @@ section[id] { scroll-margin-top: 6.5rem; }
 }
 
 .menu-toggle {
-    display: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0.65rem;
     flex-direction: column;
     gap: 4px;
     background: none;
